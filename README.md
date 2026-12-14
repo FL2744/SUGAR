@@ -1,4 +1,6 @@
-![SUGAR logo](sugar-logo.png)
+<p>
+  <img src="sugar-logo.png" alt="L1001 visual" width="375">
+</p>
 
 # SUGAR
 
