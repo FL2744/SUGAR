@@ -2,8 +2,6 @@
   <img src="sugar-logo.png" alt="L1001 visual" width="375">
 </p>
 
-# SUGAR
-
 **System for User-Generated Content Gathering, Analysis, and Representation**
 
 SUGAR is a cross-platform public-source research system for collecting social-media material, preserving provenance, organizing evidence, conducting spatial and structured analysis, and producing reviewable research products. The public engine is target-neutral; project-specific targets, query plans, and case data belong in non-public project configuration.
